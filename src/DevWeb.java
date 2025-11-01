@@ -3,4 +3,16 @@ public class DevWeb extends Pessoa {
         System.out.println("Desenvolvendo site...");
     }
 
+    @Override
+    void comer() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'comer'");
+    }
+
+    @Override
+    void respirar() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'respirar'");
+    }
+
 }

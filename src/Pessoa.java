@@ -3,9 +3,14 @@ abstract class Pessoa {
     int idade;
     String cpf;
 
-    void comer() {
-        System.out.println("Comendo...");
-    }
+    // void comer() {
+    //     System.out.println("Comendo...");
+    // }
+
+    abstract void comer();
+
+    abstract void respirar();
+
 
     // void candidarVagaPresidente() {}
 }
